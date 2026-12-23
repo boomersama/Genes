@@ -6,6 +6,7 @@
         <li IfModActive="Ludeon.RimWorld.Royalty">DLC/Royalty/1.6</li>
         <li IfModActive="ebsg.framework">Mods/EBSG Framework/1.6</li>
         <li IfModActive="jintuzilamian.gene.xenocosmetic">Mods/AFU Cosmetic Gene Expanded/1.6</li>
-        <li IfModActive="nera.spawnthosegenes">Mods/SpawnThoseGenes/1.6</li>
+        <li>Mods/SpawnThoseGenes/1.6</li>
+        <li>Mods/SpawnThoseGenes/1.7</li>
     </v1.6>
 </loadFolders>
