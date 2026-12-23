@@ -28,9 +28,9 @@
                             </li>
                             <li Class="XmlExtensions.Setting.Checkbox">
                                 <key>RCP_SpawnThoseGenesIntegration</key>
-                                <label>Better SpawnThoseGenes Integration For Vanilla Xenotypes</label>
+                                <label>Single Hair and Skin Color For Vanilla Xenotypes</label>
                                 <defaultValue>false</defaultValue>
-                                <tooltip>Pawns will spawn with only one hair/skintone from their xenotype's genepool just like baseliners.</tooltip>
+                                <tooltip>Impids spawn with one hair color and one skin color from their xenotype's genes, and highmates with one skin color, just like baseliners.</tooltip>
                             </li>
                             <li Class="XmlExtensions.Setting.Checkbox">
                                 <key>RCP_RemoveAllHair</key>

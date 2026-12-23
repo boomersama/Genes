@@ -32,8 +32,8 @@ Mods made for SpawnThoseGenes! work without changes. Remove the original (or its
 > Adjusts the commonality of hair color genes so colors like teal are more common. With this mod's hair colors active, more vibrant hair colors will be in the rotation. Realistic hair colors are still favored but to a much lower degree than vanilla.
 - Anime Eye Color Variety (requires EyeGenes2)
 > Changes the eye color pool from EyeGenes2 in a similar fashion to Anime Hair Color Variety.
-- Better SpawnThoseGenes Integration For Vanilla Xenotypes
-> Pawns will spawn with only one hair/skintone from their xenotype's genepool just like baseliners.
+- Single Hair and Skin Color For Vanilla Xenotypes
+> Impids spawn with one hair color and one skin color from their xenotype's genes, and highmates with one skin color, just like baseliners.
 - Remove Extra Hair Colors
 > Removes all hair colors added by this mod.
 
