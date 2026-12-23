@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Build: dotnet build -c Release
+    Expects this repository to be cloned into RimWorld/Mods. Otherwise pass the game folder: -p:RimWorldDir=/path/to/RimWorld
+  -->
+  <PropertyGroup>
+    <!-- Add-ons compile against this assembly name, so it has to stay SpawnThoseGenes. -->
+    <AssemblyName>SpawnThoseGenes</AssemblyName>
+    <TargetFramework>net10.0</TargetFramework>
+    <DebugType>none</DebugType>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>$(MSBuildProjectDirectory)/../../Mods/SpawnThoseGenes/1.7/Assemblies/</OutputPath>
+    <RimWorldDir Condition="'$(RimWorldDir)' == ''">$(MSBuildProjectDirectory)/../../../..</RimWorldDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp" HintPath="$(RimWorldDir)/Assembly-CSharp.dll" Private="false" />
+    <Reference Include="UnityStubs" HintPath="$(RimWorldDir)/UnityStubs.dll" Private="false" />
+    <PackageReference Include="Lib.Harmony" Version="3.0.0-rc.11" ExcludeAssets="runtime" />
+  </ItemGroup>
+</Project>

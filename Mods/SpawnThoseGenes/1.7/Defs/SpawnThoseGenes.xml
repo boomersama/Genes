@@ -1,0 +1,51 @@
+<Defs>
+    <!-- Empty on purpose. Gene packs add their groups to these with patches. -->
+    <SpawnThoseGenes.SpawnThoseGenesXenotypes>
+        <defName>Baseliner</defName>
+        <Groups />
+    </SpawnThoseGenes.SpawnThoseGenesXenotypes>
+    <SpawnThoseGenes.SpawnThoseGenesXenotypes>
+        <defName>Dirtmole</defName>
+        <Groups />
+    </SpawnThoseGenes.SpawnThoseGenesXenotypes>
+    <SpawnThoseGenes.SpawnThoseGenesXenotypes>
+        <defName>Genie</defName>
+        <Groups />
+    </SpawnThoseGenes.SpawnThoseGenesXenotypes>
+    <SpawnThoseGenes.SpawnThoseGenesXenotypes>
+        <defName>Highmate</defName>
+        <Groups />
+    </SpawnThoseGenes.SpawnThoseGenesXenotypes>
+    <SpawnThoseGenes.SpawnThoseGenesXenotypes>
+        <defName>Hussar</defName>
+        <Groups />
+    </SpawnThoseGenes.SpawnThoseGenesXenotypes>
+    <SpawnThoseGenes.SpawnThoseGenesXenotypes>
+        <defName>Impid</defName>
+        <Groups />
+    </SpawnThoseGenes.SpawnThoseGenesXenotypes>
+    <SpawnThoseGenes.SpawnThoseGenesXenotypes>
+        <defName>Neanderthal</defName>
+        <Groups />
+    </SpawnThoseGenes.SpawnThoseGenesXenotypes>
+    <SpawnThoseGenes.SpawnThoseGenesXenotypes>
+        <defName>Pigskin</defName>
+        <Groups />
+    </SpawnThoseGenes.SpawnThoseGenesXenotypes>
+    <SpawnThoseGenes.SpawnThoseGenesXenotypes>
+        <defName>Sanguophage</defName>
+        <Groups />
+    </SpawnThoseGenes.SpawnThoseGenesXenotypes>
+    <SpawnThoseGenes.SpawnThoseGenesXenotypes>
+        <defName>Starjack</defName>
+        <Groups />
+    </SpawnThoseGenes.SpawnThoseGenesXenotypes>
+    <SpawnThoseGenes.SpawnThoseGenesXenotypes>
+        <defName>Waster</defName>
+        <Groups />
+    </SpawnThoseGenes.SpawnThoseGenesXenotypes>
+    <SpawnThoseGenes.SpawnThoseGenesXenotypes>
+        <defName>Yttakin</defName>
+        <Groups />
+    </SpawnThoseGenes.SpawnThoseGenesXenotypes>
+</Defs>
